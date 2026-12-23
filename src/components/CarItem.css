@@ -1,0 +1,25 @@
+.car-card {
+    display: flex;
+    margin-top: 20px;
+    padding: 10px;
+    background-color: white;
+    border: 2px solid #7b5234;
+    border-radius: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.car-img {
+    width: 200px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.car-info {
+    padding: 10px;
+}
+
+.car-price {
+    color: seagreen;
+    font-size: 1.5em;
+}

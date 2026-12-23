@@ -1,0 +1,53 @@
+.car-container {
+    display: flex;
+    width: 1000px;
+    margin: auto;
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #7b5234;
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.car-box {
+    margin: 10px;
+    padding: 20px;
+    color: #4a3222;
+    background-color: #fdfaf6;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.car-left {
+    width: 600px;
+}
+
+.car-right {
+    width: 300px;
+    text-align: center;
+}
+
+.car-input {
+    width: 250px;
+    margin-top: 15px;
+    padding: 10px;
+    border: 2px solid #7b5234;
+    border-radius: 20px;
+    outline: none;
+}
+
+.car-btn {
+    margin: 10px;
+    padding: 10px 16px;
+    color: white;
+    background-color: #6b4423;
+    border: 2px solid #6b4423;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.car-btn:hover {
+    background-color: #4a2e16;
+    border-color: #4a2e16;
+}
